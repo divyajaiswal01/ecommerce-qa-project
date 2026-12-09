@@ -1,0 +1,6 @@
+﻿Scenario ID,Module,Coverage
+TS-REG-01,Registration,"Valid registration, required fields, duplicate email, invalid email, password mismatch and password length boundaries"
+TS-LOGIN-01,Login/Logout,"Valid/invalid credentials, empty fields, email format validation and logout"
+TS-SEARCH-01,Search,"Keyword matching, exact/partial search, no results, casing, spaces, numbers and special characters"
+TS-PD-01,Product Details,"Product information, price, stock, quantity validation, add-to-cart, tags, breadcrumbs and browser navigation"
+TS-SC-01,Shopping Cart,"Cart navigation, item details, quantity and totals, remove/empty cart, multiple products and persistence"
