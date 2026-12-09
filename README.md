@@ -175,5 +175,7 @@ This is an independent QA portfolio project conducted on a publicly available de
 - Capture screenshots for failed tests.
 
 ## Author
-DIVYA JAISWAL \n
+DIVYA JAISWAL
+
+
 QA Testing Portfolio Project | Python | Pytest | Playwright
